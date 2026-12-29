@@ -1,6 +1,6 @@
 # Intelligent UI
 
-> A workaround for Intelligent UI with GPT 6.3 Astra.
+A workaround for Intelligent UI with GPT 6.3 Astra.
 
 **Limitations:**
 - It's slower than Sol
